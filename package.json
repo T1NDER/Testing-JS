@@ -1,0 +1,17 @@
+{
+  "name": "test-function",
+  "version": "1.0.0",
+  "description": "Function to determine hero health status",
+  "type": "module",
+  "scripts": {
+    "test": "jest --coverage"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.28.5",
+    "@babel/preset-env": "^7.28.5",
+    "jest": "^30.2.0"
+  },
+  "dependencies": {
+    "core-js": "^3.47.0"
+  }
+}
